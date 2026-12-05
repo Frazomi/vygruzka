@@ -1,0 +1,115 @@
+{
+ "vid": "frazomi.vygruzka",
+ "versiya": 1,
+ "salon": "avtodiller",
+ "sozdano": "2026-12-05T20:50:30Z",
+ "chislo_mashin": 15,
+ "otpechatok": "cff0b70388cce96ae4b856797bf1b03c25aa1a308f22b7ac6bb304105aac9331",
+ "mashiny": [
+  {
+   "kod": "byd-seal-05-2026",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 9800000,
+   "srochno": false
+  },
+  {
+   "kod": "deepal-s07-2024",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 14500000,
+   "srochno": false
+  },
+  {
+   "kod": "deepal-s07-2024-215-max",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 12000000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-cerato-2021",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6700000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-k8-2021",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 15000000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-rio-2019",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6000000,
+   "srochno": false
+  },
+  {
+   "kod": "lexus-lx-470-1999",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8000000,
+   "srochno": false
+  },
+  {
+   "kod": "li-auto-l6-2025",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 25500000,
+   "srochno": false
+  },
+  {
+   "kod": "mitsubishi-pajero-2007",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 9100000,
+   "srochno": false
+  },
+  {
+   "kod": "nissan-almera-2013",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 3800000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2000",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 3700000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2012",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6800000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2019",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 11000000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-corolla-2022",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8800000,
+   "srochno": false
+  },
+  {
+   "kod": "volkswagen-polo-2021",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5800000,
+   "srochno": false
+  }
+ ]
+}
