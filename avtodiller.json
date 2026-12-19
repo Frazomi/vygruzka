@@ -1,0 +1,325 @@
+{
+ "vid": "frazomi.vygruzka",
+ "versiya": 1,
+ "salon": "avtodiller",
+ "sozdano": "2026-12-19T17:07:43Z",
+ "chislo_mashin": 45,
+ "otpechatok": "d3d6ab038af1054d66cad992e4fadb25d24a4ab7406cd2b082e5989d255d17df",
+ "mashiny": [
+  {
+   "kod": "bmw-x5-2014",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 15000000,
+   "srochno": false
+  },
+  {
+   "kod": "byd-seal-05-2026",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 9800000,
+   "srochno": false
+  },
+  {
+   "kod": "chevrolet-cobalt-2022",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 4500000,
+   "srochno": false
+  },
+  {
+   "kod": "chevrolet-malibu-2018",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8300000,
+   "srochno": false
+  },
+  {
+   "kod": "daewoo-leganza-1997",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 1700000,
+   "srochno": false
+  },
+  {
+   "kod": "deepal-s07-2024",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 14500000,
+   "srochno": false
+  },
+  {
+   "kod": "deepal-s07-2024-215-max",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 12000000,
+   "srochno": false
+  },
+  {
+   "kod": "deepal-s07-2026",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 14500000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-accent-2014",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5000000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-accent-2014-2",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 4300000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-elantra-2024",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8000000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-santa-fe-2020",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 13400000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-santa-fe-2024",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 24000000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-sonata-2012",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5300000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-sonata-2020",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 9300000,
+   "srochno": false
+  },
+  {
+   "kod": "hyundai-tucson-2019",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8900000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-cerato-2014",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 4900000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-cerato-2021",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6700000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-k8-2021",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 15000000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-optima-2016",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 7200000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-rio-2015",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 4800000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-rio-2018",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5500000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-rio-2019",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6000000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-sportage-2012",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5600000,
+   "srochno": false
+  },
+  {
+   "kod": "kia-sportage-2019",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 9500000,
+   "srochno": false
+  },
+  {
+   "kod": "lexus-lx-470-1999",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8000000,
+   "srochno": false
+  },
+  {
+   "kod": "lexus-nx-200-2015",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 11700000,
+   "srochno": false
+  },
+  {
+   "kod": "li-auto-l6-2025",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 25500000,
+   "srochno": false
+  },
+  {
+   "kod": "li-auto-l6-2026",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 25500000,
+   "srochno": false
+  },
+  {
+   "kod": "mitsubishi-pajero-2007",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 9100000,
+   "srochno": false
+  },
+  {
+   "kod": "nissan-almera-2013",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 3800000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2000",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 3700000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2003",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 4500000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2010",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5900000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2012",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6800000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2012-2",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 7900000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2012-3",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 7700000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2013",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 7600000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-camry-2019",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 11000000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-corolla-2014",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6300000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-corolla-2016",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 6800000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-corolla-2022",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 8800000,
+   "srochno": false
+  },
+  {
+   "kod": "toyota-land-cruiser-prado-2023",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 25200000,
+   "srochno": false
+  },
+  {
+   "kod": "volkswagen-polo-2014",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 4200000,
+   "srochno": false
+  },
+  {
+   "kod": "volkswagen-polo-2021",
+   "istochnik": "tablitsa",
+   "sostoyanie": "v_prodazhe",
+   "tsena": 5800000,
+   "srochno": false
+  }
+ ]
+}
